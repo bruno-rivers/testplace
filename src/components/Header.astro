@@ -1,0 +1,65 @@
+---
+import navData from "../data/routes";
+---
+
+<header class="main-header">
+  <div class="logo-container">
+    <img src="/logo.svg" alt="Mycell.AI Logo" class="logo" />
+    <span>Mycell.AI</span>
+  </div>
+  <nav class="main-nav">
+    <ul>
+      {
+        navData.map((item) => (
+          <li>
+            <a href={item.path} class={Astro.url.pathname === item.path ? 'active' : ''}>
+              {item.name}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</header>
+
+<style>
+  .main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--card-bg);
+    border-bottom: 1px solid #444;
+  }
+
+  .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+
+  .logo {
+    height: 40px;
+  }
+
+  .main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+  }
+
+  .main-nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    padding-bottom: 0.5rem;
+  }
+
+  .main-nav a.active {
+    border-bottom: 2px solid var(--accent-orange);
+    font-weight: bold;
+  }
+</style>

@@ -1,35 +1,42 @@
+:root {
+  --dark-bg: #1a1a1a;
+  --card-bg: #2a2a2a;
+  --text-color: #f0f0f0;
+  --accent-orange: #ffab40;
+  --accent-blue: #407bff;
+  --accent-purple: #ab40ff;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
-
 body {
   font-family: 'Open Sans', sans-serif;
   letter-spacing: 0.2px;
-  color: #333;
+  background-color: var(--dark-bg);
+  color: var(--text-color);
   margin: 0;
   padding: 0;
   overflow: hidden;
 }
 
-h1 {
+h1, h2, h3, h4, h5, h6 {
   font-family: 'Noto Serif', serif;
+  color: var(--text-color);
+}
+
+h1 {
   font-size: 39px;
   line-height: 42px;
   margin-bottom: 50px;
-
 }
 
 h2 {
-  font-family: 'Noto Serif', serif;
   font-size: 28px;
   line-height: 30px;
-  text-align: center;
-  color: #333;
   margin-block-start: 40px;
   margin-block-end: 30px;
-  margin-inline-start: 0px;
-  margin-inline-end: 0px;
 }
 
 p {
@@ -38,6 +45,7 @@ p {
 }
 
 a {
+  color: var(--accent-orange);
   text-decoration: none;
 }
 
